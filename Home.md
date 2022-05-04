@@ -2,9 +2,8 @@ Benvinguts a la wiki de Dander!
 
 L’objectiu d'aquest treball es fer una aplicació amb unes funcionalitats similars a 
 l’aplicació de "Tinder".
-Algunes de les especificacions que he pensat pel treball serien aquestes. 
-L’ordenació de les especificacions es de les que penso que podrien ser més 
-assequibles a les que penso que serien més difícils de realitzar:
+Algunes de les especificacions les quals s'han plantejat per desenvolupar aquest projecte són aquestes. 
+L’ordenació de les especificacions està feta per poder seguir una estructura de projecte:
 1. La connexió entre dos dispositius, en aquest cas entre dos usuaris que 
 estiguin registrats a la base de dades.
 En el cas que dos usuaris facin ‘’match’’ que puguin veure credencials 
